@@ -1,19 +1,23 @@
 # xrMPE Launcher
 
-## Последняя версия - 0.9.25
+## Последняя версия - 0.9.27
 
 ### Русский:
 
-- Добавлены настройки "Раздавать карты игрокам", "Скорость раздачи на игрока" и "Одновременных загрузок". Данные опции позволяют делиться игровыми локациями (картами) с игроками, у которых их нет.
-- Исправлена техническая ошибка, из-за которой файлы сохранений могли неправильно загружаться лаунчером.
-- На вкладку "Сервер" добавлена кнопка "Опции игры", которая содержит специфичные для выбранного режима игры опции настройки сервера. Они аналогичны настройкам внутри оригинальной игры. Если ни один режим игры не выбран, то кнопка "Опции игры" не отображается.
-- Добавлен функционал, позволяющий лаунчеру получать доступ к серверам для загрузки новостей и обновлений игры даже при блокировках необходимых ресурсов.
-- Разблокирована карта: "Новогоднее АТП" для режима "Оборона".
+- Исправлен редкий вылет приложения при старте загрузки игры.
+- Добавлена опция проверки целостности файлов игры.
+- Добавлена возможность приостановки и возобновления загрузки файлов. Прогресс сохраняется при закрытии приложения.
+- Исправлена ошибка, из-за которой приложение могло заново скачивать файлы, которые не требуют загрузки.
+- Исправлено название карты `mp_military2`. Теперь игра работает с ней корректно.
+- Исправлен процесс загрузки файлов и добавлена поддержка HTTP/2. Это должно немного увеличить скорость скачивания.
+- Добавлена проверка наличия свободного места для игры перед её скачиванием.
 
 ### English:
 
-- Added the "Share maps with players", "Upload speed per player", and "Simultaneous downloads" settings. These options allow sharing game locations (maps) with players who do not have them.
-- Fixed a technical issue that could cause save files to be loaded incorrectly by the launcher.
-- Added a "Game Options" button to the "Server" tab containing server configuration options specific to the selected game mode. They mirror the settings from the original game. If no game mode is selected, the "Game Options" button is not displayed.
-- Added functionality that allows the launcher to access servers to fetch game news and updates even when the required resources are blocked.
-- Unlocked map: "Christmas Vehicle station" for "Defence".
+- Fixed a rare application crash when starting a game download.
+- Added an option to verify the integrity of game files.
+- Added the ability to pause and resume file downloads. Progress is saved when the application is closed.
+- Fixed an issue where the application could re-download files that did not need to be downloaded.
+- Fixed the name of the `mp_military2` map. The game now handles it correctly.
+- Fixed the file download process and added HTTP/2 support. This should slightly improve download speeds.
+- Added a check for available disk space before downloading the game.
