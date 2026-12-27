@@ -1,6 +1,6 @@
 # xrMPE Launcher
 
-## Последняя версия - 0.9.27
+## Последняя версия - 0.9.28
 
 ### Русский:
 
@@ -11,6 +11,7 @@
 - Исправлено название карты `mp_military2`. Теперь игра работает с ней корректно.
 - Исправлен процесс загрузки файлов и добавлена поддержка HTTP/2. Это должно немного увеличить скорость скачивания.
 - Добавлена проверка наличия свободного места для игры перед её скачиванием.
+- Исправлена ошибка, из-за которой при выборе Spacewar опции лаунчер некоротно считал, что файлы игры повреждены.
 
 ### English:
 
@@ -21,3 +22,4 @@
 - Fixed the name of the `mp_military2` map. The game now handles it correctly.
 - Fixed the file download process and added HTTP/2 support. This should slightly improve download speeds.
 - Added a check for available disk space before downloading the game.
+- Fixed an issue where the launcher would incorrectly determine that the game files for Spacewar were corrupted.
